@@ -11,12 +11,14 @@ import socket
 DOMAIN_FILE = "domains.txt"
 
 # 2. WHOIS Notification schedule
-NOTIFY_WHOIS_SPECIFIC_DAYS = [60, 45, 30, 15]
-NOTIFY_WHOIS_DAILY_BEFORE_DAYS = 10 # 10 দিন আগে থেকে প্রতিদিন
+NOTIFY_WHOIS_SPECIFIC_DAYS = [9999]
+NOTIFY_WHOIS_DAILY_BEFORE_DAYS = 365
+
 
 # 3. SSL Notification schedule
-NOTIFY_SSL_SPECIFIC_DAYS = [30, 15, 7]
-NOTIFY_SSL_DAILY_BEFORE_DAYS = 3  # 3 দিন আগে থেকে প্রতিদিন
+NOTIFY_SSL_SPECIFIC_DAYS = [9999]
+NOTIFY_SSL_DAILY_BEFORE_DAYS = 365
+
 
 # 4. Notification Service Secrets
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
